@@ -4,6 +4,7 @@ import tailwindcss from '@tailwindcss/vite';
 import path from 'path';
 
 export default defineConfig({
+  envPrefix: 'API_',
   resolve: {
     alias: {
       '@': path.resolve(__dirname, 'src'),

@@ -46,7 +46,7 @@ npm install
 npm run dev          # Vite dev server
 ```
 
-API base URL is set via `VITE_API_URL` env variable. Dev server proxies `/api → localhost:3000`.
+API base URL is set via `API_URL` env variable. Dev server proxies `/api → localhost:3000`.
 
 ### Build & Checks
 
